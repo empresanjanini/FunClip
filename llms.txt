@@ -1,0 +1,27 @@
+# FunClip
+
+> FunASR-powered video transcription, subtitle generation, and LLM-assisted clipping tool with a local Gradio UI
+
+## Documentation
+
+- [README](README.md): project overview and primary usage documentation.
+- [CONTRIBUTING.md](CONTRIBUTING.md): contribution workflow.
+- [LICENSE](LICENSE): license terms.
+- [docs/](docs/): detailed technical documentation and references.
+
+## Technology
+
+- Python.
+
+## Project structure
+
+- `docs/`.
+- `font/`.
+- `funclip/`: FunClip application package.
+- `scripts/`: developer and build scripts.
+- `tests/`: automated tests.
+
+## Repository
+
+- [GitHub repository](https://github.com/empresanjanini/FunClip)
+- Default branch: `main`.
